@@ -4,14 +4,33 @@ Extension Chrome pour surveiller la page de check-in de 1337, recharger automati
 
 ## Utilisation directe
 
-1. Téléchargez `1337-checkin-fast-watcher-v1.1.0.zip` depuis le repo ou une release GitHub.
-2. Extrayez le zip.
-3. Ouvrez `chrome://extensions`.
-4. Activez `Developer mode`.
-5. Cliquez sur `Load unpacked`.
-6. Sélectionnez le dossier extrait `1337-checkin-extension`.
-7. Ouvrez `https://admission.1337.ma/candidature/check-in`.
-8. Cliquez une fois sur `Enable sound` dans le panneau de l'extension.
+1. Ouvrez le repo GitHub.
+2. Cliquez sur le bouton vert `Code`.
+3. Cliquez sur `Download ZIP`.
+
+![Téléchargement du repo](assets/screenshots/github-download.png)
+
+4. Extrayez l'archive téléchargée sur votre ordinateur.
+5. Ouvrez `chrome://extensions`.
+6. Activez `Developer mode` en haut a droite.
+7. Cliquez sur `Load unpacked`.
+8. Sélectionnez le dossier extrait `1337-checkin-extension`.
+
+![Chargement de l'extension](assets/screenshots/chrome-extensions-load-unpacked.png)
+
+9. Ouvrez `https://admission.1337.ma/candidature/check-in`.
+10. Cliquez une fois sur `Enable sound` dans le panneau de l'extension.
+
+## Installation Rapide
+
+- Télécharger le repo en ZIP
+- Extraire le dossier
+- Ouvrir `chrome://extensions`
+- Activer `Developer mode`
+- Cliquer sur `Load unpacked`
+- Choisir le dossier `1337-checkin-extension`
+- Ouvrir la page 1337
+- Cliquer sur `Enable sound`
 
 ## Ce Que Fait L'extension
 
