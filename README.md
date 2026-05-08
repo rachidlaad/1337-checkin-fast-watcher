@@ -21,6 +21,8 @@ Extension Chrome pour surveiller la page de check-in de 1337, recharger automati
 9. Ouvrez `https://admission.1337.ma/candidature/check-in`.
 10. Cliquez une fois sur `Enable sound` dans le panneau de l'extension.
 
+![Activation du son sur la page 1337](assets/screenshots/checkin-enable-sound.png)
+
 ## Installation Rapide
 
 - Télécharger le repo en ZIP
