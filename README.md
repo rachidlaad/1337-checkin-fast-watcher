@@ -1,34 +1,34 @@
 # 1337 Check-in Fast Watcher
 
-Chrome extension for watching the 1337 check-in page, auto-refreshing while no slots are visible, playing alerts, and auto-picking the best visible option.
+Extension Chrome pour surveiller la page de check-in de 1337, recharger automatiquement quand aucun slot n'est visible, jouer des alertes sonores et choisir automatiquement la meilleure option visible.
 
-## Direct Use
+## Utilisation directe
 
-1. Download `1337-checkin-fast-watcher-v1.1.0.zip` from the repo or a GitHub release.
-2. Extract the zip.
-3. Open `chrome://extensions`.
-4. Enable `Developer mode`.
-5. Click `Load unpacked`.
-6. Select the extracted `1337-checkin-extension` folder.
-7. Open `https://admission.1337.ma/candidature/check-in`.
-8. Click `Enable sound` once in the watcher panel.
+1. Téléchargez `1337-checkin-fast-watcher-v1.1.0.zip` depuis le repo ou une release GitHub.
+2. Extrayez le zip.
+3. Ouvrez `chrome://extensions`.
+4. Activez `Developer mode`.
+5. Cliquez sur `Load unpacked`.
+6. Sélectionnez le dossier extrait `1337-checkin-extension`.
+7. Ouvrez `https://admission.1337.ma/candidature/check-in`.
+8. Cliquez une fois sur `Enable sound` dans le panneau de l'extension.
 
-## What It Does
+## Ce Que Fait L'extension
 
-- Reloads randomly between 3 and 10 seconds while no slots are visible
-- Watches the exact check-in section for live changes
-- Plays a small heartbeat sound before each auto-reload
-- Plays a louder alert when a check-in appears
-- Stops auto-refresh as soon as a check-in is detected
-- Prefers `Benguerir`, then `Jul./Aug.`, then any other visible available option
+- Recharge aléatoirement entre 3 et 10 secondes tant qu'aucun slot n'est visible
+- Surveille la section exacte du check-in pour détecter les changements en direct
+- Joue un petit son de battement avant chaque rechargement automatique
+- Joue une alerte sonore plus forte quand un check-in apparaît
+- Arrête l'auto-refresh dès qu'un check-in est détecté
+- Privilégie `Benguerir`, puis `Jul./Aug.`, puis toute autre option visible disponible
 
-## Included Files
+## Fichiers Inclus
 
-- `1337-checkin-extension/`: unpacked Chrome extension
-- `1337-checkin-fast-watcher-v1.1.0.zip`: packaged release zip
-- `1337-checkin-extension/store-assets/`: store listing and publishing materials
+- `1337-checkin-extension/` : extension Chrome en mode unpacked
+- `1337-checkin-fast-watcher-v1.1.0.zip` : zip prêt à être utilisé
+- `1337-checkin-extension/store-assets/` : textes et documents pour une publication
 
 ## Notes
 
-- This is a manual-install Chrome extension, not a Chrome Web Store install
-- If Chrome stops audio after a long idle period, click `Enable sound` again
+- L'installation se fait manuellement, pas via le Chrome Web Store
+- Si Chrome coupe le son après une longue période d'inactivité, cliquez à nouveau sur `Enable sound`
