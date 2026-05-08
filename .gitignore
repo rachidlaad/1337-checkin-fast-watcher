@@ -1,0 +1,7 @@
+.codex
+.pw-user-data/
+.qodo/
+__pycache__/
+output/
+state/
+watch_1337_checkin.py

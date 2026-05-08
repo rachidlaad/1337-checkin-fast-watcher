@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "1337 Check-in Fast Watcher",
+  "version": "1.1.0",
+  "description": "Reloads the 1337 check-in page and clicks the best available slot.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "host_permissions": [
+    "https://admission.1337.ma/*"
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://admission.1337.ma/candidature/check-in*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
